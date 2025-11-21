@@ -2,5 +2,6 @@
   <Project Path="RemoteDownloader.API/RemoteDownloader.API.csproj" />
   <Project Path="RemoteDownloader.AppHost/RemoteDownloader.AppHost.csproj" />
   <Project Path="RemoteDownloader.ServiceDefaults/RemoteDownloader.ServiceDefaults.csproj" />
+  <Project Path="RemoteDownloader.Share/RemoteDownloader.Share.csproj" Id="ed9fa0c6-8d1f-4c07-9bad-e54291741d19" />
   <Project Path="RemoteDownloader.UI/RemoteDownloader.UI.csproj" />
 </Solution>
