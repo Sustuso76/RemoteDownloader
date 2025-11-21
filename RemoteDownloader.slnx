@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="RemoteDownloader.API/RemoteDownloader.API.csproj" />
+  <Project Path="RemoteDownloader.AppHost/RemoteDownloader.AppHost.csproj" />
+  <Project Path="RemoteDownloader.ServiceDefaults/RemoteDownloader.ServiceDefaults.csproj" />
+  <Project Path="RemoteDownloader.UI/RemoteDownloader.UI.csproj" />
+</Solution>
